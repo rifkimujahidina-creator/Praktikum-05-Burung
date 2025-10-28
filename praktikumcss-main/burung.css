@@ -1,0 +1,101 @@
+body {
+    background-color: rgb(68, 97, 88);
+    color: white;
+}
+h1 {
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+}
+
+.img {
+  border: 5px solid gray;
+  border-radius: 25px;
+  display: flex;
+  margin: 20px auto; 
+  width: 220px;      
+}
+
+
+.foto {
+  background-color: black;
+  padding: 20px;
+  display: flex;           
+  justify-content: center; 
+  align-items: center;    
+  gap: 20px;               
+}
+
+.foto img {
+  width: 200px;
+  border: 4px solid white;
+  border-radius: 15px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.foto img:hover {
+  transform: scale(1.05);
+}
+
+
+.promo {
+    text-align: center;
+    color: black;
+}
+
+.cod {
+    display: block;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: aqua;
+    padding: 10px 5px;
+    color: black;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+.cod p {
+    text-align: center;      
+    font-weight: bold;
+    font-size: 30px;         
+    margin: 0;               
+}
+
+
+#tombol {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    border: 2px solid whitesmoke;
+    background-color: yellow;
+    color: red;
+    font-size: 20px;      
+    text-align: center;   
+    padding: 10px 20px;   
+    border-radius: 10px;  
+}
+
+
+    footer {
+      background-color: black;
+      color: greenyellow;
+      text-align: center;
+      padding: 15px 0;
+      width: 100%;
+      border-top: 3px solid greenyellow;
+      margin-top: auto; /* dorong footer ke bawah */
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    footer a {
+      color: greenyellow;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
